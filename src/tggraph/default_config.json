@@ -1,0 +1,77 @@
+{
+	"resolution@vec": [800, 600],
+	"graph_region": {
+		"lower@vec": [75, 25],
+		"upper@vec": [775, 525],
+	},
+	"bg_colour@tuple": [255, 255, 255],
+
+	"points": {
+		"size": 4,
+		"line_width": 1,
+		"style": "circle", // cross, circle, hidden
+		"colour@tuple": [0, 0, 0]
+	},
+	"lines": {
+		"width": 2,
+		"colour@tuple": [0, 0, 0]
+	},
+	"grid": {
+		"show": true,
+		"colour@tuple" : [180, 180, 180],
+		"width": 1,
+		"target_grid_size@vec": [75, 75] // Target grid size in px
+	},
+	"border": {
+		"show": true,
+		"colour@tuple" : [180, 180, 180],
+		"width": 2
+	},
+	"labels": {
+		"show": true,
+		"colour@tuple": [0, 0, 0],
+		"align": "left",
+		"anchor": "lm",
+		"font": "C:/Windows/Fonts/NotoSerif-Regular.ttf",
+		"size": 12
+	},
+	"axes": {
+		"colour@tuple": [0, 0, 0],
+		"width": 2,
+		"tick_size": 10,
+		"tick_width": 1,
+
+		"x":{
+			"default_title": "Default X Axis Title",
+			"multiplier_text": " ({stdform})",
+			"multiplier": 1,
+			"decimal_places": 2,
+
+			"fixed_origin": false, // If true, axis will always start at the origin, otherwise it will be set automatically
+			"viewport_padding": 0.1 // Multiplied by range to calculate the padding of the viewport
+									//(eg. 0.1 will be 10% padding on either end of the data points)
+		},
+		"y": {
+			"default_title": "Default Y Axis Title",
+			"multiplier_text": " ({stdform})",
+			"rotate_title": true,
+			"multiplier": 1,
+			"decimal_places": 2,
+
+			"fixed_origin": false, // If true, axis will always start at the origin, otherwise it will be set automatically
+			"viewport_padding": 0.1 // Multiplied by range to calculate the padding of the viewport
+									//(eg. 0.1 will be 10% padding on either end of the data points)
+		},
+
+		"number_text": {
+			"font": "C:/Windows/Fonts/NotoSerif-Regular.ttf",
+			"size": 12,
+			"colour@tuple": [0, 0, 0]
+		},
+		"title_text": {
+			"font": "C:/Windows/Fonts/NotoSerif-Regular.ttf",
+			"size": 12,
+			"colour@tuple": [0, 0, 0]
+		}
+	}
+}
